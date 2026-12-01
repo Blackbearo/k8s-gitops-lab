@@ -1,5 +1,5 @@
 replicas: 2
-message: "Hello from EKS v2"
+message: "Hello from EKS v3 via ALB"
 ingress:
   enabled: true
 
