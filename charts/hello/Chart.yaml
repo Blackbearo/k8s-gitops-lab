@@ -1,3 +1,5 @@
 apiVersion: v2
 name: hello
-version: 0.1.0
+description: 示範 GitOps 流程的 nginx 靜態網頁
+type: application
+version: 0.2.0

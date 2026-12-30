@@ -1,5 +1,10 @@
 replicas: 2
 message: "Hello from EKS v3 via ALB"
 ingress:
-  enabled: false   # 第 7 週改 true
-
+  enabled: false   # true 會建立 ALB（計費），需先安裝 AWS Load Balancer Controller
+resources:
+  requests:
+    cpu: 10m
+    memory: 32Mi
+  limits:
+    memory: 64Mi
