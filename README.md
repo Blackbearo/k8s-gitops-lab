@@ -22,6 +22,12 @@ flowchart LR
   B -->|target-type ip| H
 ```
 
+## 成果
+
+推送 `values.yaml` 後，ArgoCD 自動同步，經 ALB 網址看到更新後的內容（2026-12-01）：
+
+![經 ALB 存取的網頁](docs/alb-result.png)
+
 ## 重點設計
 
 | 項目 | 作法 |
